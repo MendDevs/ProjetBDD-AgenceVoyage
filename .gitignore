@@ -5,7 +5,11 @@ env/
 
 # Python
 __pycache__/
-*.py[cod]
+*.py[cod]cd /Users/markie/Desktop/Computer Science/DataBase/ProjetBDD
+git init
+git add .
+git status   # quick check that .env and secrets are not staged; if they are, fix .gitignore first
+git commit -m "Initial commit: AgenceVoyage project — schema, app, notebook, data"
 *$py.class
 *.so
 .Python
